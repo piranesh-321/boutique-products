@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "name": "Cotton Saree",
+    "price": 1200,
+    "image": "https://drive.google.com/uc?export=view&id=1SmpZrf1hg3FZkUkEf3bj6l9eS2fFJx-_"
+  },
+  {
+    "id": 2,
+    "name": "Silk Saree",
+    "price": 3500,
+    "image": "https://drive.google.com/uc?export=view&id=1SmpZrf1hg3FZkUkEf3bj6l9eS2fFJx-_"
+  }
+]
